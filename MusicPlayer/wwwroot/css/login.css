@@ -1,0 +1,74 @@
+﻿body {
+    background: url('/image/logggg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    width: 350px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    color: white;
+    position: relative;
+}
+
+    .login-box h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+
+.form-control {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+    color: white;
+    border-radius: 0;
+    margin-bottom: 15px;
+}
+
+    .form-control::placeholder {
+        color: #ccc;
+    }
+
+.form-check-label,
+.form-text a {
+    color: #ddd;
+}
+
+.btn-login {
+    background-color: #333;
+    color: white;
+    width: 100%;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+    .btn-login:hover {
+        background-color: #555;
+    }
+
+.additional-links {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+.text-register {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+}

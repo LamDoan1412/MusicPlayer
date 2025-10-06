@@ -1,0 +1,29 @@
+﻿@page
+@model MusicWebsite.Pages.UpdateModel
+@{
+    ViewData["Title"] = "Cập Nhật Bài Hát";
+}
+
+<div class="container mt-5">
+    <h1 class="mb-4">📤 Cập Nhật Bài Hát</h1>
+
+    @if (!string.IsNullOrEmpty(Model.Message))
+    {
+        <div class="alert @(Model.Message.Contains("thành công") ? "alert-success" : "alert-danger")">
+            @Model.Message
+        </div>
+    }
+
+    <form method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label class="form-label">Chọn file MP3</label>
+            <input type="file" class="form-control" name="SongFile" accept=".mp3" required />
+        </div>
+        <button type="submit" class="btn btn-primary">Tải Lên</button>
+        <a asp-page="/Index" class="btn btn-secondary ms-2">Hủy</a>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
